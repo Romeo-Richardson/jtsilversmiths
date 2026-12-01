@@ -842,6 +842,20 @@ const SideMenu = () => {
       link: "/",
       items: [
         {
+          name: "2 Piece Buckle Bar Buckle Set",
+          link: "/",
+          subItems: [
+            {
+              name: "Bar Buckle Set",
+              link: "/",
+            },
+            {
+              name: "Bar Buckle Standalone",
+              link: "/",
+            },
+          ],
+        },
+        {
           name: "3 Piece Buckle Sets OV",
           link: "/",
         },
@@ -862,10 +876,6 @@ const SideMenu = () => {
               link: "/",
             },
           ],
-        },
-        {
-          name: "Bar Buckles",
-          link: "/",
         },
         {
           name: "Concho Buckles w/ Berries",
