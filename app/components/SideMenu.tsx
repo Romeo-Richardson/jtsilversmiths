@@ -864,10 +864,6 @@ const SideMenu = () => {
           ],
         },
         {
-          name: "Austin Star w/ Turquoise",
-          link: "/",
-        },
-        {
           name: "Bar Buckles",
           link: "/",
         },
@@ -934,7 +930,7 @@ const SideMenu = () => {
               link: "/",
             },
             {
-              name: "Austin Star",
+              name: "Austin Star /w Turquoise",
               link: "/",
             },
             {
