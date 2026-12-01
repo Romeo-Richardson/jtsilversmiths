@@ -930,11 +930,63 @@ const SideMenu = () => {
           link: "/",
           subItems: [
             {
-              name: "Arrowhead",
+              name: "Arrow Head",
+              link: "/",
+            },
+            {
+              name: "Breast Collar Concho",
+              link: "/",
+            },
+            {
+              name: "Card Suit Motif",
+              link: "/",
+            },
+            {
+              name: "Custom Conchos",
+              link: "/",
+            },
+            {
+              name: "Halter Conchos",
+              link: "/",
+            },
+            {
+              name: "Heart",
               link: "/",
             },
             {
               name: "Old West",
+              link: "/",
+            },
+            {
+              name: "Oval",
+              link: "/",
+            },
+            {
+              name: "Pico Bola Edge",
+              link: "/",
+            },
+            {
+              name: "Pico Bola with Berries",
+              link: "/",
+            },
+            {
+              name: "Round",
+              link: "/",
+            },
+            {
+              name: "Round w/ Silver Rope Edge",
+              link: "/",
+            },
+            {
+              name: "Santa Clara (aka Daisy)",
+              link: "/",
+            },
+            {
+              name: "Star with Berries",
+              link: "/",
+            },
+            {
+              name: "Turquoise",
               link: "/",
             },
           ],
