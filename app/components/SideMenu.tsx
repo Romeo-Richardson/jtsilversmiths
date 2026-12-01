@@ -850,7 +850,7 @@ const SideMenu = () => {
           link: "/",
         },
         {
-          name: "3 Piece Buckle Sets German Silver",
+          name: "3 Piece Buckle Sets GERMAN SILVER",
           link: "/",
           subItems: [
             {
