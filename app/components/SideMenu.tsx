@@ -842,18 +842,12 @@ const SideMenu = () => {
       link: "/",
       items: [
         {
-          name: "2 Piece Buckle Bar Buckle Set",
+          name: "2 Piece Bar Buckle Sets",
           link: "/",
-          subItems: [
-            {
-              name: "Bar Buckle Set",
-              link: "/",
-            },
-            {
-              name: "Bar Buckle Standalone",
-              link: "/",
-            },
-          ],
+        },
+        {
+          name: "BAR BUCKLE",
+          link: "/",
         },
         {
           name: "3 Piece Buckle Sets OV",
