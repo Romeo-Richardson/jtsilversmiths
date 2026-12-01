@@ -13,10 +13,13 @@ export const GET = async (req: NextRequest) => {
     }
 
     allItems.forEach(async (x) => {
-      if (x.categories.includes("Split Reins")) {
+      if (
+        x.categories.includes("Split Reins") &&
+        x.categories.includes("Rawhide & Leather")
+      ) {
         await prisma.items.update({
           where: { id: x.id },
-          data: { categories: { push: "Diameter 3/8" } },
+          data: { categories: { push: "Diameter 5/16" } },
         });
       }
     });

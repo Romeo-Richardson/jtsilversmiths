@@ -850,6 +850,20 @@ const SideMenu = () => {
           link: "/",
         },
         {
+          name: "3 Piece Buckle Sets German Silver",
+          link: "/",
+          subItems: [
+            {
+              name: "Santa Barbara #401",
+              link: "/",
+            },
+            {
+              name: "Sonoita #400",
+              link: "/",
+            },
+          ],
+        },
+        {
           name: "Austin Star w/ Turquoise",
           link: "/",
         },
@@ -889,16 +903,38 @@ const SideMenu = () => {
           name: "Santa Clara Conchos & Sets",
           link: "/",
         },
+        {
+          name: "Buckle Tips",
+          link: "/",
+          subItems: [
+            {
+              name: "5/8 Inch Strap",
+              link: "/",
+            },
+            {
+              name: "1/2 Inch Strap",
+              link: "/",
+            },
+            {
+              name: "3/4 Inch Strap",
+              link: "/",
+            },
+            {
+              name: "1 Inch Strap",
+              link: "/",
+            },
+          ],
+        },
+        {
+          name: "Conchos",
+          link: "/",
+        },
       ],
     },
     {
       name: "Rawhide & Leather",
       link: "/",
       items: [
-        {
-          name: "Belts",
-          link: "/",
-        },
         {
           name: "Bosals",
           link: "/",
@@ -963,6 +999,10 @@ const SideMenu = () => {
         },
         {
           name: "Riata",
+          link: "/",
+        },
+        {
+          name: "Belts",
           link: "/",
         },
         {
@@ -1075,23 +1115,22 @@ const SideMenu = () => {
               <summary>{menuItem.name}</summary>
               <ul>
                 {menuItem.items.map((subMenuItem, subMenuItemKey) =>
-                  !subMenuItem.subItems ? (
-                    <ul key={subMenuItemKey}>
-                      <li
-                        onClick={(e) => {
-                          e.preventDefault();
-                          setSearchQueryInput(null);
-                          setCurrentlySelectedQuery(subMenuItem.name);
-                          console.log("About to set...");
-                          setSecondaryCategory(subMenuItem.name);
-                          setSecondaryQuery(subMenuItem.link);
-                          console.log(data.data);
-                          setupQuery(data.data);
-                        }}
-                      >
-                        <a href="">{subMenuItem.name}</a>
-                      </li>
-                    </ul>
+                  !subMenuItem.subItems?.length ? (
+                    <li
+                      key={subMenuItemKey}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        setSearchQueryInput(null);
+                        setCurrentlySelectedQuery(subMenuItem.name);
+                        console.log("About to set...");
+                        setSecondaryCategory(subMenuItem.name);
+                        setSecondaryQuery(subMenuItem.link);
+                        console.log(data.data);
+                        setupQuery(data.data);
+                      }}
+                    >
+                      <a href="">{subMenuItem.name}</a>
+                    </li>
                   ) : (
                     <li
                       key={subMenuItemKey}
@@ -1100,11 +1139,12 @@ const SideMenu = () => {
                         setSecondaryCategory(subMenuItem.name);
                       }}
                     >
-                      <details open={false}>
+                      <details>
                         <summary>{subMenuItem.name}</summary>
-                        {subMenuItem.subItems?.map((item, key) => (
-                          <ul key={key}>
+                        <ul>
+                          {subMenuItem.subItems.map((item, key) => (
                             <li
+                              key={key}
                               onClick={(e) => {
                                 e.preventDefault();
                                 setSearchQueryInput(null);
@@ -1117,8 +1157,8 @@ const SideMenu = () => {
                             >
                               <a>{item.name}</a>
                             </li>
-                          </ul>
-                        ))}
+                          ))}
+                        </ul>
                       </details>
                     </li>
                   ),
