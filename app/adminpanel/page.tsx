@@ -287,7 +287,7 @@ const page = () => {
     { name: "Concho Buckles w/ Berries", status: false },
     { name: "Heart", status: false },
     { name: "Hexagon OV", status: false },
-    { name: "Loredo Center Buckle Set", status: false },
+    { name: "Laredo Center Buckle Set", status: false },
     { name: "Longhorn Brown w/ OV", status: false },
     { name: "Pico Bola", status: false },
     { name: "Santa Clara Conchos & Sets", status: false },
