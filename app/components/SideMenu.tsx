@@ -934,6 +934,10 @@ const SideMenu = () => {
               link: "/",
             },
             {
+              name: "Austin Star",
+              link: "/",
+            },
+            {
               name: "Breast Collar Concho",
               link: "/",
             },
