@@ -904,7 +904,7 @@ const SideMenu = () => {
           link: "/",
         },
         {
-          name: "Buckle Tips",
+          name: "Buckle Tips & Keepers",
           link: "/",
           subItems: [
             {
