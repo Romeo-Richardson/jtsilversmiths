@@ -954,6 +954,10 @@ const SideMenu = () => {
               link: "/",
             },
             {
+              name: "Letter Conchos for Belt",
+              link: "/",
+            },
+            {
               name: "Old West",
               link: "/",
             },
