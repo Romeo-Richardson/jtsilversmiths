@@ -846,11 +846,11 @@ const SideMenu = () => {
           link: "/",
         },
         {
-          name: "Laredo Center Buckle Set",
+          name: "BAR BUCKLE",
           link: "/",
         },
         {
-          name: "BAR BUCKLE",
+          name: "Laredo Center Buckle Set",
           link: "/",
         },
         {
